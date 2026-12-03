@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Himanshp1234/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/Himanshp1234/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Himanshp1234/leetcode/tree/master/0064-minimum-path-sum) |
+| [0079-word-search](https://github.com/Himanshp1234/leetcode/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Himanshp1234/leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Himanshp1234/leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Himanshp1234/leetcode/tree/master/0118-pascals-triangle) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/Himanshp1234/leetcode/tree/master/0006-zigzag-conversion) |
 | [0043-multiply-strings](https://github.com/Himanshp1234/leetcode/tree/master/0043-multiply-strings) |
 | [0072-edit-distance](https://github.com/Himanshp1234/leetcode/tree/master/0072-edit-distance) |
+| [0079-word-search](https://github.com/Himanshp1234/leetcode/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/Himanshp1234/leetcode/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/Himanshp1234/leetcode/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/Himanshp1234/leetcode/tree/master/0115-distinct-subsequences) |
@@ -356,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Himanshp1234/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/Himanshp1234/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Himanshp1234/leetcode/tree/master/0064-minimum-path-sum) |
+| [0079-word-search](https://github.com/Himanshp1234/leetcode/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/Himanshp1234/leetcode/tree/master/0200-number-of-islands) |
 | [0741-cherry-pickup](https://github.com/Himanshp1234/leetcode/tree/master/0741-cherry-pickup) |
 | [0931-minimum-falling-path-sum](https://github.com/Himanshp1234/leetcode/tree/master/0931-minimum-falling-path-sum) |
@@ -406,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/Himanshp1234/leetcode/tree/master/0051-n-queens) |
+| [0079-word-search](https://github.com/Himanshp1234/leetcode/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/Himanshp1234/leetcode/tree/master/0089-gray-code) |
 | [0140-word-break-ii](https://github.com/Himanshp1234/leetcode/tree/master/0140-word-break-ii) |
 | [0494-target-sum](https://github.com/Himanshp1234/leetcode/tree/master/0494-target-sum) |
@@ -472,6 +476,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Himanshp1234/leetcode/tree/master/0079-word-search) |
 | [0100-same-tree](https://github.com/Himanshp1234/leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Himanshp1234/leetcode/tree/master/0101-symmetric-tree) |
 | [0200-number-of-islands](https://github.com/Himanshp1234/leetcode/tree/master/0200-number-of-islands) |
