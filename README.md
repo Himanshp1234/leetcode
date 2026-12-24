@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/Himanshp1234/leetcode/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Himanshp1234/leetcode/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/Himanshp1234/leetcode/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/Himanshp1234/leetcode/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/Himanshp1234/leetcode/tree/master/0368-largest-divisible-subset) |
 | [0371-sum-of-two-integers](https://github.com/Himanshp1234/leetcode/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Himanshp1234/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -699,4 +700,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Himanshp1234/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Himanshp1234/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
