@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Himanshp1234/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Himanshp1234/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/Himanshp1234/leetcode/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Himanshp1234/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/Himanshp1234/leetcode/tree/master/1201-ugly-number-iii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Himanshp1234/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Himanshp1234/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Himanshp1234/leetcode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/Himanshp1234/leetcode/tree/master/0338-counting-bits) |
 | [0371-sum-of-two-integers](https://github.com/Himanshp1234/leetcode/tree/master/0371-sum-of-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/Himanshp1234/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0980-unique-paths-iii](https://github.com/Himanshp1234/leetcode/tree/master/0980-unique-paths-iii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Himanshp1234/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Himanshp1234/leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -532,6 +534,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Himanshp1234/leetcode/tree/master/0101-symmetric-tree) |
 | [0200-number-of-islands](https://github.com/Himanshp1234/leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Himanshp1234/leetcode/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Himanshp1234/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1020-number-of-enclaves](https://github.com/Himanshp1234/leetcode/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/Himanshp1234/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Himanshp1234/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -551,6 +554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Himanshp1234/leetcode/tree/master/0200-number-of-islands) |
 | [0279-perfect-squares](https://github.com/Himanshp1234/leetcode/tree/master/0279-perfect-squares) |
 | [0547-number-of-provinces](https://github.com/Himanshp1234/leetcode/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Himanshp1234/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1020-number-of-enclaves](https://github.com/Himanshp1234/leetcode/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/Himanshp1234/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Himanshp1234/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
